@@ -35,9 +35,9 @@
     "PROTECTED": {
       // Exposed root path, fill in like '/media/music'
       // 展示路径，填写格式 '/媒体/音乐'
-      "EXPOSE_PATH": "/",
+      "EXPOSE_PATH": "/SSHEMW",
       // Require authentication for all paths | 是否对所有路径启用鉴权
-      "REQUIRE_AUTH": false,
+      "REQUIRE_AUTH": true,
       // auth paths, case-insensitive
       // when REQUIRE_AUTH=true, these paths are public; otherwise, these paths require auth
       // 鉴权路径，不区分大小写。当 REQUIRE_AUTH=true，则这些路径为公开路径；否则，这些路径需要身份验证
